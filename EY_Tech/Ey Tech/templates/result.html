@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Data Validation Result</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0a0a0a;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 30px;
+        }
+        h2 {
+            color: #00bfff;
+        }
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background: #1a1a1a;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 0 15px rgba(0,0,255,0.3);
+        }
+        th, td {
+            border: 1px solid #2e2e2e;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #007acc;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #121212;
+        }
+        .container {
+            text-align: center;
+        }
+        .decision {
+            font-size: 18px;
+            margin-top: 20px;
+            color: #00ffcc;
+        }
+        .explanation {
+            margin-top: 10px;
+            font-size: 14px;
+            color: #b0b0b0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>✅ Data Validation Report</h2>
+
+        <h3>User Entered Data:</h3>
+        <table>
+            <tr><th>NPI ID</th><td>{{ user.npi_id }}</td></tr>
+            <tr><th>Name</th><td>{{ user.name }}</td></tr>
+            <tr><th>Email</th><td>{{ user.email }}</td></tr>
+            <tr><th>Phone</th><td>{{ user.phone }}</td></tr>
+            <tr><th>Address</th><td>{{ user.address }}</td></tr>
+        </table>
+
+        <h3>Official API Data:</h3>
+        <table>
+            <tr><th>Name</th><td>{{ api.name }}</td></tr>
+            <tr><th>Email</th><td>{{ api.email }}</td></tr>
+            <tr><th>Phone</th><td>{{ api.phone }}</td></tr>
+            <tr><th>Address</th><td>{{ api.address }}</td></tr>
+        </table>
+
+        <h3>Confidence Scores:</h3>
+        <table>
+            <tr><th>Name</th><td>{{ scores.name_conf }}</td></tr>
+            <tr><th>Email</th><td>{{ scores.email_conf }}</td></tr>
+            <tr><th>Phone</th><td>{{ scores.phone_conf }}</td></tr>
+            <tr><th>Address</th><td>{{ scores.address_conf }}</td></tr>
+            <tr><th>Overall</th><td><strong>{{ scores.overall }}</strong></td></tr>
+        </table>
+
+        <div class="decision"><b>Decision:</b> {{ reasoning.decision }}</div>
+        <div class="explanation"><b>Reason:</b> {{ reasoning.explanation }}</div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Provider Info Enrichment</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-dark text-light">
+  <div class="container mt-5 text-center">
+    <h2>Information Enrichment Agent</h2>
+    <form action="/enrich" method="POST" class="mt-4">
+      <input class="form-control mb-3" name="name" placeholder="Enter Provider Name" required>
+      <input class="form-control mb-3" name="doctor_id" placeholder="Doctor ID (optional)">
+      <input class="form-control mb-3" name="speciality" placeholder="Specialty (e.g., Pediatrics)">
+      <input class="form-control mb-3" name="location" placeholder="Location (e.g., PCMC, Pune)">
+      <textarea class="form-control mb-3" name="notes" placeholder="Any additional context..." rows="3"></textarea>
+      <button class="btn btn-success">Enrich Information</button>
+    </form>
+  </div>
+</body>
+</html>

@@ -1,0 +1,23 @@
+[project]
+name = "info-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4>=4.14.2",
+    "bs4>=0.0.2",
+    "flask>=3.1.2",
+    "langchain>=1.0.0",
+    "langchain-openai>=1.0.0",
+    "langgraph>=1.0.0",
+    "lxml>=6.0.2",
+    "openai>=2.3.0",
+    "pandas>=2.3.3",
+    "pdfplumber>=0.11.7",
+    "playwright>=1.55.0",
+    "python-dotenv>=1.2.1",
+    "requests>=2.32.5",
+    "rich>=14.2.0",
+    "selenium>=4.36.0",
+]

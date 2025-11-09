@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Provider Data Validation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6fa;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 60%;
+            margin: 100px auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #1e3a8a;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        input, textarea, button {
+            padding: 10px;
+            font-size: 1em;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        textarea {
+            resize: none;
+        }
+        button {
+            background-color: #1e3a8a;
+            color: #fff;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+        button:hover {
+            background-color: #3b82f6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>🧍 Provider Data Validation Form</h2>
+        <form action="/validate" method="POST">
+            <input type="text" name="npi_id" placeholder="Enter NPI ID" required>
+            <input type="text" name="name" placeholder="Enter Provider Name" required>
+            <input type="text" name="phone" placeholder="Enter Phone Number">
+            <input type="email" name="email" placeholder="Enter Email Address">
+            <textarea name="address" placeholder="Enter Address"></textarea>
+            <button type="submit">Validate Data</button>
+        </form>
+    </div>
+</body>
+</html>
